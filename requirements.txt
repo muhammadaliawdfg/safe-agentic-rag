@@ -1,3 +1,9 @@
+# Minimal requirements for the scaffold
+faiss-cpu
+numpy
+langchain
+openai
+python-dotenv
 langchain
 langchain-community
 langchain-google-genai
